@@ -10,7 +10,8 @@ body {
     background-color: hsl(185, 75%, 39%);
     font-size: 18px;
     font-family: "Kumbh Sans", sans-serif;
-    min-height: 100vh;
+    min-height: 100dvh;
+    padding-inline: 1.5rem;
     display: grid;
     place-items: center;
 
@@ -25,7 +26,7 @@ body {
 
 .card {
     height: 24.5rem;
-    width: 350px;
+    width: min(100%, 350px);
     background-color: white;
     display: grid;
     grid-template-rows: 1.2fr 1.2fr 0.8fr;
@@ -38,13 +39,10 @@ body {
     grid-column: 1;
     background-image: url("./images/bg-pattern-card.svg");
     border-radius: 15px 15px 0 0;
-    /* background-size: cover;
-    background-repeat: no-repeat; */
 }
 
 .card img {
     grid-area: image;
-    grid-row: 1;
     width: 97px;
     border: 5px solid white;
     border-radius: 50%;
@@ -66,12 +64,11 @@ body {
     display: grid;
     grid-template-columns: auto auto;
     align-items: center;
-    /* display: flex; */
 }
 
 .profile h1,
 .profile span,
-.data h2 {
+.data dt {
     font-size: 1.3rem;
 }
 
@@ -86,22 +83,31 @@ body {
 }
 
 .profile p,
-.data p {
+.data dd {
     color: hsl(227, 10%, 46%);
- 
 }
 
 .profile h1,
-.data h2 {
+.data dt {
     color: hsl(229, 23%, 23%);
 }
 
 .data {
+    grid-area: datas;
+    display: grid;
+    text-align: center;
+    grid-template-rows: auto 1fr;
+}
+
+.data dl {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-area: datas;
-    text-align: center;
-    grid-template-rows: auto auto;
+}
+
+.data dl > div {
+    display: grid;
+    row-gap: 0.35rem;
+    align-content: center;
 }
 
 .data hr {
@@ -112,6 +118,10 @@ body {
     background-color: hsl(0, 0%, 85%);
 }
 
-.data p {
+.data dt {
+    font-weight: 700;
+}
+
+.data dd {
     font-size: 1rem;
 }
