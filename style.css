@@ -10,7 +10,7 @@ body {
     background-color: hsl(185, 75%, 39%);
     font-size: 18px;
     font-family: "Kumbh Sans", sans-serif;
-    min-height: 100dvh;
+    min-height: 100vh;
     padding-inline: 1.5rem;
     display: grid;
     place-items: center;

@@ -8,15 +8,11 @@
   <link rel="stylesheet" href="style.css">
   <title>Frontend Mentor | Profile card component</title>
 
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
   <div class="card">
-    <div class="background"></div>
-    <img src="./images/image-victor.jpg" alt="Victor Crest">
+    <div class="background" aria-hidden="true"></div>
+    <img src="./images/image-victor.jpg" alt="Victor Crest profilepicture">
 
     <div class="profile">
       <div>
@@ -28,18 +24,20 @@
 
     <section class="data">
       <hr>
-      <div>
-        <h2>80K</h2>
-        <p>Followers</p>
-      </div>
-      <div>
-        <h2>803K</h2>
-        <p>Likes</p>
-      </div>
-      <div>
-        <h2>1.4K</h2>
-        <p>Photos</p>
-      </div>
+      <dl>
+        <div>
+          <dt>80K</dt>
+          <dd>Followers</dd>
+        </div>
+        <div>
+          <dt>803K</dt>
+          <dd>Likes</dd>
+        </div>
+        <div>
+          <dt>1.4K</dt>
+          <dd>Photos</dd>
+        </div>
+      </dl>
     </section>
 
   </div>
